@@ -1,0 +1,11 @@
+KOL IDS™ release · 2026-10-05
+
+REPORT UI / DEPLOY CACHE FIX
+- /KOLIDS now loads the latest report UI cache-buster.
+- Campaign Intelligence CSV is explicitly styled as a white secondary export button.
+- Step 07 report hero has increased horizontal padding and text spacing.
+- Complete this campaign remains an explicit action and only marks the campaign COMPLETE after the database update is confirmed.
+- Campaign History continues to retain completed campaigns for later review.
+
+- Campaign completion now uses the authenticated `complete_campaign` RPC with explicit membership + active-subscription checks.
+- All workspace entry points use the same cache-buster so /KOLIDS and /KOLIDSworkspace cannot load different app.js revisions.
